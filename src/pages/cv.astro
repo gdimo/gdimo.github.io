@@ -11,7 +11,9 @@ import profile from '../data/profile.json';
       <span class="kicker">Curriculum vitae</span>
       <h1>CV & Publications</h1>
       {cv.cvPdf ? (
-        <a class="btn btn-primary" href={cv.cvPdf} download>Download CV (PDF)</a>
+        <a class="btn btn-primary" href={cv.cvPdf} download="dimopoulos_cv.pdf">
+          Detailed CV (PDF)
+        </a>
       ) : (
         <p class="muted">A downloadable PDF version is coming soon.</p>
       )}
